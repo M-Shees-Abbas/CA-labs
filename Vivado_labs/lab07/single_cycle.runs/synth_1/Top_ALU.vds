@@ -1,0 +1,276 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Wed Oct 14 14:23:53 2026
+# Process ID: 28628
+# Current directory: D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.runs/synth_1
+# Command line: vivado.exe -log Top_ALU.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Top_ALU.tcl
+# Log file: D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.runs/synth_1/Top_ALU.vds
+# Journal file: D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source Top_ALU.tcl -notrace
+Command: synth_design -top Top_ALU -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 13148
+CRITICAL WARNING: [Synth 8-2490] overwriting previous definition of module full_adder [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/adder.v:23]
+CRITICAL WARNING: [Synth 8-2490] overwriting previous definition of module alu_32bit [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/alu_32bit.v:23]
+CRITICAL WARNING: [Synth 8-2490] overwriting previous definition of module adder_32bit [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/adder_32bit.v:23]
+CRITICAL WARNING: [Synth 8-2490] overwriting previous definition of module reg_file [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/single_cycle.v:23]
+CRITICAL WARNING: [Synth 8-2490] overwriting previous definition of module sub_32bit [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/sub_32bit.v:22]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1028.016 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'Top_ALU' [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/Top_ALU.v:23]
+INFO: [Synth 8-6157] synthesizing module 'alu_32bit' [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/alu_32bit.v:23]
+	Parameter AND_OP bound to: 3'b000 
+	Parameter OR_OP bound to: 3'b001 
+	Parameter XOR_OP bound to: 3'b010 
+	Parameter ADD_OP bound to: 3'b011 
+	Parameter SUB_OP bound to: 3'b100 
+	Parameter SLL_OP bound to: 3'b101 
+	Parameter SRL_OP bound to: 3'b110 
+INFO: [Synth 8-6157] synthesizing module 'adder_32bit' [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/adder_32bit.v:23]
+INFO: [Synth 8-6157] synthesizing module 'full_adder' [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/adder.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'full_adder' (1#1) [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/adder.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'adder_32bit' (2#1) [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/adder_32bit.v:23]
+INFO: [Synth 8-6157] synthesizing module 'sub_32bit' [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/sub_32bit.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'sub_32bit' (3#1) [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/sub_32bit.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'alu_32bit' (4#1) [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/alu_32bit.v:23]
+WARNING: [Synth 8-7071] port 'zero' of module 'alu_32bit' is unconnected for instance 'alu' [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/Top_ALU.v:32]
+WARNING: [Synth 8-7023] instance 'alu' of module 'alu_32bit' has 8 connections declared, but only 7 given [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/Top_ALU.v:32]
+INFO: [Synth 8-6155] done synthesizing module 'Top_ALU' (5#1) [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/Top_ALU.v:23]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1028.016 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1028.016 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1028.016 ; gain = 0.000
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1028.016 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc]
+WARNING: [Vivado 12-584] No ports matched 'seg[0]'. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:39]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:39]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[1]'. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:40]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:40]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[2]'. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:41]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:41]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[3]'. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:42]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:42]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[4]'. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:43]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:43]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[5]'. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:44]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:44]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[6]'. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:45]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:45]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'dp'. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:46]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:46]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[0]'. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:47]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:47]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[1]'. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:48]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:48]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[2]'. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:49]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:49]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[3]'. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:50]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc:50]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Top_ALU_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Top_ALU_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1028.016 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1028.016 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1028.016 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1028.016 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1028.016 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1028.016 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 128   
++---Registers : 
+	               32 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 1     
+	   8 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 1028.016 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1028.016 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1028.016 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1032.688 ; gain = 4.672
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 1038.465 ; gain = 10.449
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 1038.465 ; gain = 10.449
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 1038.465 ; gain = 10.449
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 1038.465 ; gain = 10.449
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 1038.465 ; gain = 10.449
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 1038.465 ; gain = 10.449
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+------+------+
+|      |Cell  |Count |
++------+------+------+
+|1     |BUFG  |     1|
+|2     |LUT2  |     3|
+|3     |LUT3  |     5|
+|4     |LUT4  |     1|
+|5     |LUT5  |    11|
+|6     |LUT6  |    12|
+|7     |MUXF7 |     7|
+|8     |FDRE  |     9|
+|9     |IBUF  |    22|
+|10    |OBUF  |    16|
++------+------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 1038.465 ; gain = 10.449
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:15 ; elapsed = 00:00:20 . Memory (MB): peak = 1038.465 ; gain = 10.449
+Synthesis Optimization Complete : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 1038.465 ; gain = 10.449
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1050.508 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 7 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1050.543 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+25 Infos, 14 Warnings, 17 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:25 ; elapsed = 00:00:29 . Memory (MB): peak = 1050.543 ; gain = 22.527
+INFO: [Common 17-1381] The checkpoint 'D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.runs/synth_1/Top_ALU.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file Top_ALU_utilization_synth.rpt -pb Top_ALU_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Oct 14 14:24:26 2026...

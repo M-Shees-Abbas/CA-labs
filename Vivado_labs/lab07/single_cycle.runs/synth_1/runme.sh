@@ -24,7 +24,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='C:/Users/User/Desktop/Files/single_cycle/single_cycle.runs/synth_1'
+HD_PWD='D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.runs/synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log
@@ -40,4 +40,4 @@ EAStep()
      fi
 }
 
-EAStep vivado -log reg_file.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source reg_file.tcl
+EAStep vivado -log Top_ALU.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Top_ALU.tcl

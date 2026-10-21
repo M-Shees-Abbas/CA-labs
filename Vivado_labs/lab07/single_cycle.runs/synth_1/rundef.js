@@ -23,7 +23,7 @@ eval( EAInclude(ISEJScriptLib) );
 
 
 ISEStep( "vivado",
-         "-log reg_file.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source reg_file.tcl" );
+         "-log Top_ALU.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Top_ALU.tcl" );
 
 
 

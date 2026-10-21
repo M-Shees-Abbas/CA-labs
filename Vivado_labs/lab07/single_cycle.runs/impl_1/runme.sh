@@ -24,7 +24,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='C:/Users/User/Desktop/Files/single_cycle/single_cycle.runs/impl_1'
+HD_PWD='D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.runs/impl_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log
@@ -41,7 +41,7 @@ EAStep()
 }
 
 # pre-commands:
-/bin/touch .init_design.begin.rst
-EAStep vivado -log reg_file.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source reg_file.tcl -notrace
+/bin/touch .write_bitstream.begin.rst
+EAStep vivado -log Top_ALU.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source Top_ALU.tcl -notrace
 
 

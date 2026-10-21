@@ -2,24 +2,603 @@
 # Vivado v2020.1 (64-bit)
 # SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
 # IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
-# Start of session at: Wed Oct 14 12:55:33 2026
-# Process ID: 21496
-# Current directory: C:/Users/ma11212/CA lab/CA-labs/Vivado_labs/lab07
-# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent22448 C:\Users\ma11212\CA lab\CA-labs\Vivado_labs\lab07\single_cycle.xpr
-# Log file: C:/Users/ma11212/CA lab/CA-labs/Vivado_labs/lab07/vivado.log
-# Journal file: C:/Users/ma11212/CA lab/CA-labs/Vivado_labs/lab07\vivado.jou
+# Start of session at: Wed Oct 14 13:22:18 2026
+# Process ID: 25984
+# Current directory: D:/CA/CA-labs/Vivado_labs/lab07
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent24232 D:\CA\CA-labs\Vivado_labs\lab07\single_cycle.xpr
+# Log file: D:/CA/CA-labs/Vivado_labs/lab07/vivado.log
+# Journal file: D:/CA/CA-labs/Vivado_labs/lab07\vivado.jou
 #-----------------------------------------------------------
 start_gui
-open_project {C:/Users/ma11212/CA lab/CA-labs/Vivado_labs/lab07/single_cycle.xpr}
+open_project D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/ma11212/CA lab/CA-labs/Vivado_labs/lab07' since last save.
 Scanning sources...
 Finished scanning sources
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2020.1/data/ip'.
+open_project: Time (s): cpu = 00:00:12 ; elapsed = 00:00:05 . Memory (MB): peak = 1024.754 ; gain = 0.000
+update_compile_order -fileset sources_1
+close [ open D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final.v w ]
+add_files D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final.v
+update_compile_order -fileset sources_1
+set_property top final [current_fileset]
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
 update_compile_order -fileset sources_1
 set_property SOURCE_SET sources_1 [get_filesets sim_1]
-close [ open {C:/Users/ma11212/CA lab/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sim_1/new/RF_ALU_FSM_tb.v} w ]
-add_files -fileset sim_1 {{C:/Users/ma11212/CA lab/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sim_1/new/RF_ALU_FSM_tb.v}}
+close [ open D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sim_1/new/final_tb.v w ]
+add_files -fileset sim_1 D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sim_1/new/final_tb.v
 update_compile_order -fileset sim_1
-exit
-INFO: [Common 17-206] Exiting Vivado at Wed Oct 14 13:19:41 2026...
+reset_run synth_1
+launch_runs synth_1 -jobs 8
+WARNING: [HDL 9-3756] overwriting previous definition of module 'full_adder' [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final.v:41]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'adder_32bit' [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final.v:55]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'alu_32bit' [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final.v:85]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'reg_file' [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/single_cycle.v:23]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'sub_32bit' [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/sub_32bit.v:22]
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'full_adder()' found in library 'xil_defaultlib'
+Duplicate found at line 23 of file D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/adder.v
+	(Active) Duplicate found at line 41 of file D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'adder_32bit()' found in library 'xil_defaultlib'
+Duplicate found at line 23 of file D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/adder_32bit.v
+	(Active) Duplicate found at line 55 of file D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'alu_32bit()' found in library 'xil_defaultlib'
+Duplicate found at line 23 of file D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/alu_32bit.v
+	(Active) Duplicate found at line 85 of file D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'reg_file()' found in library 'xil_defaultlib'
+Duplicate found at line 9 of file D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final.v
+	(Active) Duplicate found at line 23 of file D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/single_cycle.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'sub_32bit()' found in library 'xil_defaultlib'
+Duplicate found at line 74 of file D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final.v
+	(Active) Duplicate found at line 22 of file D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/sub_32bit.v
+[Wed Oct 14 13:43:32 2026] Launched synth_1...
+Run output will be captured here: D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.runs/synth_1/runme.log
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'RegisterFile_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj RegisterFile_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/single_cycle.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module reg_file
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sim_1/new/single.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RegisterFile_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim'
+"xelab -wto 97bf7d3cbec44eedbc2453ddb30ef7b5 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RegisterFile_tb_behav xil_defaultlib.RegisterFile_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto 97bf7d3cbec44eedbc2453ddb30ef7b5 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RegisterFile_tb_behav xil_defaultlib.RegisterFile_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.reg_file
+Compiling module xil_defaultlib.RegisterFile_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot RegisterFile_tb_behav
+
+****** Webtalk v2020.1 (64-bit)
+  **** SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+  **** IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim/xsim.dir/RegisterFile_tb_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Wed Oct 14 13:45:26 2026...
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:09 . Memory (MB): peak = 1024.754 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '9' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "RegisterFile_tb_behav -key {Behavioral:sim_1:Functional:RegisterFile_tb} -tclbatch {RegisterFile_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+source RegisterFile_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'RegisterFile_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:08 ; elapsed = 00:00:17 . Memory (MB): peak = 1024.754 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'RegisterFile_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj RegisterFile_tb_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim'
+"xelab -wto 97bf7d3cbec44eedbc2453ddb30ef7b5 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RegisterFile_tb_behav xil_defaultlib.RegisterFile_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto 97bf7d3cbec44eedbc2453ddb30ef7b5 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RegisterFile_tb_behav xil_defaultlib.RegisterFile_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "RegisterFile_tb_behav -key {Behavioral:sim_1:Functional:RegisterFile_tb} -tclbatch {RegisterFile_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+source RegisterFile_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'RegisterFile_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 1024.754 ; gain = 0.000
+set_property top RF_ALU_FSM_tb [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+export_ip_user_files -of_objects  [get_files D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final.v] -no_script -reset -force -quiet
+remove_files  D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final.v
+update_compile_order -fileset sources_1
+close [ open D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final_fsm.v w ]
+add_files D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final_fsm.v
+update_compile_order -fileset sources_1
+set_property top final_fsm [current_fileset]
+update_compile_order -fileset sources_1
+launch_simulation
+Command: launch_simulation 
+boost::filesystem::remove: The process cannot access the file because it is being used by another process: "D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim/simulate.log"
+update_compile_order -fileset sources_1
+launch_simulation
+Command: launch_simulation 
+boost::filesystem::remove: The process cannot access the file because it is being used by another process: "D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim/simulate.log"
+launch_simulation
+Command: launch_simulation 
+boost::filesystem::remove: The process cannot access the file because it is being used by another process: "D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim/simulate.log"
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'RF_ALU_FSM_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj RF_ALU_FSM_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final_fsm.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module reg_file
+INFO: [VRFC 10-311] analyzing module full_adder
+INFO: [VRFC 10-311] analyzing module adder_32bit
+INFO: [VRFC 10-311] analyzing module sub_32bit
+INFO: [VRFC 10-311] analyzing module alu_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/sub_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sub_32bit
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'sub_32bit' [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/sub_32bit.v:22]
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sim_1/new/final_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RegisterFile_tb
+INFO: [VRFC 10-311] analyzing module RF_ALU_FSM_tb
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim'
+"xelab -wto 97bf7d3cbec44eedbc2453ddb30ef7b5 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RF_ALU_FSM_tb_behav xil_defaultlib.RF_ALU_FSM_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto 97bf7d3cbec44eedbc2453ddb30ef7b5 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RF_ALU_FSM_tb_behav xil_defaultlib.RF_ALU_FSM_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3283] element index 4 into 'i' is out of bounds [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sim_1/new/final_tb.v:182]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.reg_file
+Compiling module xil_defaultlib.full_adder
+Compiling module xil_defaultlib.adder_32bit_default
+Compiling module xil_defaultlib.sub_32bit
+Compiling module xil_defaultlib.alu_32bit
+Compiling module xil_defaultlib.RF_ALU_FSM_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot RF_ALU_FSM_tb_behav
+
+****** Webtalk v2020.1 (64-bit)
+  **** SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+  **** IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim/xsim.dir/RF_ALU_FSM_tb_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Wed Oct 14 14:11:01 2026...
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:07 . Memory (MB): peak = 1024.754 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '7' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "RF_ALU_FSM_tb_behav -key {Behavioral:sim_1:Functional:RF_ALU_FSM_tb} -tclbatch {RF_ALU_FSM_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+source RF_ALU_FSM_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+[FSM ] t=5000  -> IDLE  (op_idx=0)
+[FSM ] t=45000  -> INIT_REGS  (op_idx=0)
+[FSM ] t=85000  -> READ_REGISTERS  (op_idx=0)
+[FSM ] t=95000  -> ALU_OPERATION  (op_idx=0)
+[PASS] t=105000  ALU input a = x1
+[PASS] t=105000  ALU input b = x2
+[PASS] t=105000  ALU result correct
+[PASS] t=105000  ALU cout correct
+       op=3  a=10101010 b=01010101  result=11111111 cout=0 zero=0
+[FSM ] t=105000  -> WRITE_REGISTERS  (op_idx=0)
+[FSM ] t=115000  -> VERIFY_RAW  (op_idx=0)
+[FAIL] t=125000  read-after-write
+[FSM ] t=125000  -> READ_REGISTERS  (op_idx=1)
+[FSM ] t=135000  -> ALU_OPERATION  (op_idx=1)
+[PASS] t=145000  ALU input a = x1
+[PASS] t=145000  ALU input b = x2
+[PASS] t=145000  ALU result correct
+[PASS] t=145000  ALU cout correct
+       op=4  a=10101010 b=01010101  result=0f0f0f0f cout=1 zero=0
+[FSM ] t=145000  -> WRITE_REGISTERS  (op_idx=1)
+[FSM ] t=155000  -> VERIFY_RAW  (op_idx=1)
+[FAIL] t=165000  read-after-write
+[FSM ] t=165000  -> READ_REGISTERS  (op_idx=2)
+[FSM ] t=175000  -> ALU_OPERATION  (op_idx=2)
+[PASS] t=185000  ALU input a = x1
+[PASS] t=185000  ALU input b = x2
+[PASS] t=185000  ALU result correct
+[PASS] t=185000  ALU cout correct
+       op=0  a=10101010 b=01010101  result=00000000 cout=0 zero=0
+[FSM ] t=185000  -> WRITE_REGISTERS  (op_idx=2)
+[FSM ] t=195000  -> VERIFY_RAW  (op_idx=2)
+[FAIL] t=205000  read-after-write
+[FSM ] t=205000  -> READ_REGISTERS  (op_idx=3)
+[FSM ] t=215000  -> ALU_OPERATION  (op_idx=3)
+[PASS] t=225000  ALU input a = x1
+[PASS] t=225000  ALU input b = x2
+[PASS] t=225000  ALU result correct
+[PASS] t=225000  ALU cout correct
+       op=1  a=10101010 b=01010101  result=11111111 cout=0 zero=0
+[FSM ] t=225000  -> WRITE_REGISTERS  (op_idx=3)
+[FSM ] t=235000  -> VERIFY_RAW  (op_idx=3)
+[FAIL] t=245000  read-after-write
+[FSM ] t=245000  -> READ_REGISTERS  (op_idx=4)
+[FSM ] t=255000  -> ALU_OPERATION  (op_idx=4)
+[PASS] t=265000  ALU input a = x1
+[PASS] t=265000  ALU input b = x2
+[PASS] t=265000  ALU result correct
+[PASS] t=265000  ALU cout correct
+       op=2  a=10101010 b=01010101  result=11111111 cout=0 zero=0
+[FSM ] t=265000  -> WRITE_REGISTERS  (op_idx=4)
+[FSM ] t=275000  -> VERIFY_RAW  (op_idx=4)
+[FAIL] t=285000  read-after-write
+[FSM ] t=285000  -> READ_REGISTERS  (op_idx=5)
+[FSM ] t=295000  -> ALU_OPERATION  (op_idx=5)
+[PASS] t=305000  ALU input a = x1
+[PASS] t=305000  ALU input b = x2
+[PASS] t=305000  ALU result correct
+[PASS] t=305000  ALU cout correct
+       op=5  a=10101010 b=01010101  result=20202020 cout=0 zero=0
+[FSM ] t=305000  -> WRITE_REGISTERS  (op_idx=5)
+[FSM ] t=315000  -> VERIFY_RAW  (op_idx=5)
+[FAIL] t=325000  read-after-write
+[FSM ] t=325000  -> READ_REGISTERS  (op_idx=6)
+[FSM ] t=335000  -> ALU_OPERATION  (op_idx=6)
+[PASS] t=345000  ALU input a = x1
+[PASS] t=345000  ALU input b = x2
+[PASS] t=345000  ALU result correct
+[PASS] t=345000  ALU cout correct
+       op=6  a=10101010 b=01010101  result=08080808 cout=0 zero=0
+[FSM ] t=345000  -> WRITE_REGISTERS  (op_idx=6)
+[FSM ] t=355000  -> VERIFY_RAW  (op_idx=6)
+[FAIL] t=365000  read-after-write
+[FSM ] t=365000  -> READ_REGISTERS  (op_idx=7)
+[FSM ] t=375000  -> ALU_OPERATION  (op_idx=7)
+[PASS] t=385000  ALU input a = x1
+[PASS] t=385000  ALU input b = x2
+[PASS] t=385000  ALU result correct
+[PASS] t=385000  ALU cout correct
+       op=3  a=10101010 b=01010101  result=11111111 cout=0 zero=0
+[FSM ] t=385000  -> WRITE_REGISTERS  (op_idx=7)
+[FSM ] t=395000  -> VERIFY_RAW  (op_idx=7)
+[PASS] t=405000  read-after-write
+[PASS] t=405000  x0 stays zero
+[FSM ] t=405000  -> CHECK_SETUP  (op_idx=8)
+[FSM ] t=415000  -> CHECK_ZERO  (op_idx=8)
+[PASS] t=425000  ALU zero flag (BEQ)
+[FSM ] t=425000  -> CHECK_SETUP  (op_idx=8)
+[FSM ] t=435000  -> CHECK_ZERO  (op_idx=8)
+[PASS] t=445000  ALU zero flag (BEQ)
+[FSM ] t=445000  -> FLAG_CHECK  (op_idx=8)
+[PASS] t=455000  flag x12 written (equal)
+[PASS] t=455000  flag x13 not written (!equal)
+[FSM ] t=455000  -> DONE  (op_idx=8)
+---- final register contents ----
+x0 = 00000000
+x1 = 10101010
+x2 = 01010101
+x3 = 00000005
+x4 = 00000000
+x5 = 00000000
+x6 = 00000000
+x7 = 00000000
+x8 = 00000000
+x9 = 00000000
+x10 = 00000000
+x11 = 10101010
+x12 = 00000001
+x13 = 00000000
+=================================================
+ RESULT: 38 checks passed, 7 failed
+ SOME TESTS FAILED
+=================================================
+$finish called at time : 485 ns : File "D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sim_1/new/final_tb.v" Line 403
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'RF_ALU_FSM_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:06 ; elapsed = 00:00:13 . Memory (MB): peak = 1024.754 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+close_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:07 . Memory (MB): peak = 1079.434 ; gain = 0.000
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'RF_ALU_FSM_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj RF_ALU_FSM_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final_fsm.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module reg_file
+INFO: [VRFC 10-311] analyzing module full_adder
+INFO: [VRFC 10-311] analyzing module adder_32bit
+INFO: [VRFC 10-311] analyzing module sub_32bit
+INFO: [VRFC 10-311] analyzing module alu_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/single_cycle.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module reg_file
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'reg_file' [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/single_cycle.v:23]
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/sub_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sub_32bit
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'sub_32bit' [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/sub_32bit.v:22]
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sim_1/new/final_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RegisterFile_tb
+INFO: [VRFC 10-311] analyzing module RF_ALU_FSM_tb
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim'
+"xelab -wto 97bf7d3cbec44eedbc2453ddb30ef7b5 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RF_ALU_FSM_tb_behav xil_defaultlib.RF_ALU_FSM_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto 97bf7d3cbec44eedbc2453ddb30ef7b5 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RF_ALU_FSM_tb_behav xil_defaultlib.RF_ALU_FSM_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.reg_file
+Compiling module xil_defaultlib.full_adder
+Compiling module xil_defaultlib.adder_32bit_default
+Compiling module xil_defaultlib.sub_32bit
+Compiling module xil_defaultlib.alu_32bit
+Compiling module xil_defaultlib.RF_ALU_FSM_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot RF_ALU_FSM_tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "RF_ALU_FSM_tb_behav -key {Behavioral:sim_1:Functional:RF_ALU_FSM_tb} -tclbatch {RF_ALU_FSM_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+source RF_ALU_FSM_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+[FSM ] t=5000  -> IDLE  (op_idx=0)
+[FSM ] t=45000  -> INIT_REGS  (op_idx=0)
+[FSM ] t=85000  -> READ_REGISTERS  (op_idx=0)
+[FSM ] t=95000  -> ALU_OPERATION  (op_idx=0)
+[PASS] t=105000  ALU input a = x1
+[PASS] t=105000  ALU input b = x2
+[PASS] t=105000  ALU result correct
+[PASS] t=105000  ALU cout correct
+       op=3  a=10101010 b=01010101  result=11111111 cout=0 zero=0
+[FSM ] t=105000  -> WRITE_REGISTERS  (op_idx=0)
+[FSM ] t=115000  -> VERIFY_RAW  (op_idx=0)
+[PASS] t=125000  read-after-write
+[FSM ] t=125000  -> READ_REGISTERS  (op_idx=1)
+[FSM ] t=135000  -> ALU_OPERATION  (op_idx=1)
+[PASS] t=145000  ALU input a = x1
+[PASS] t=145000  ALU input b = x2
+[PASS] t=145000  ALU result correct
+[PASS] t=145000  ALU cout correct
+       op=4  a=10101010 b=01010101  result=0f0f0f0f cout=1 zero=0
+[FSM ] t=145000  -> WRITE_REGISTERS  (op_idx=1)
+[FSM ] t=155000  -> VERIFY_RAW  (op_idx=1)
+[PASS] t=165000  read-after-write
+[FSM ] t=165000  -> READ_REGISTERS  (op_idx=2)
+[FSM ] t=175000  -> ALU_OPERATION  (op_idx=2)
+[PASS] t=185000  ALU input a = x1
+[PASS] t=185000  ALU input b = x2
+[PASS] t=185000  ALU result correct
+[PASS] t=185000  ALU cout correct
+       op=0  a=10101010 b=01010101  result=00000000 cout=0 zero=0
+[FSM ] t=185000  -> WRITE_REGISTERS  (op_idx=2)
+[FSM ] t=195000  -> VERIFY_RAW  (op_idx=2)
+[PASS] t=205000  read-after-write
+[FSM ] t=205000  -> READ_REGISTERS  (op_idx=3)
+[FSM ] t=215000  -> ALU_OPERATION  (op_idx=3)
+[PASS] t=225000  ALU input a = x1
+[PASS] t=225000  ALU input b = x2
+[PASS] t=225000  ALU result correct
+[PASS] t=225000  ALU cout correct
+       op=1  a=10101010 b=01010101  result=11111111 cout=0 zero=0
+[FSM ] t=225000  -> WRITE_REGISTERS  (op_idx=3)
+[FSM ] t=235000  -> VERIFY_RAW  (op_idx=3)
+[PASS] t=245000  read-after-write
+[FSM ] t=245000  -> READ_REGISTERS  (op_idx=4)
+[FSM ] t=255000  -> ALU_OPERATION  (op_idx=4)
+[PASS] t=265000  ALU input a = x1
+[PASS] t=265000  ALU input b = x2
+[PASS] t=265000  ALU result correct
+[PASS] t=265000  ALU cout correct
+       op=2  a=10101010 b=01010101  result=11111111 cout=0 zero=0
+[FSM ] t=265000  -> WRITE_REGISTERS  (op_idx=4)
+[FSM ] t=275000  -> VERIFY_RAW  (op_idx=4)
+[PASS] t=285000  read-after-write
+[FSM ] t=285000  -> READ_REGISTERS  (op_idx=5)
+[FSM ] t=295000  -> ALU_OPERATION  (op_idx=5)
+[PASS] t=305000  ALU input a = x1
+[PASS] t=305000  ALU input b = x2
+[PASS] t=305000  ALU result correct
+[PASS] t=305000  ALU cout correct
+       op=5  a=10101010 b=01010101  result=20202020 cout=0 zero=0
+[FSM ] t=305000  -> WRITE_REGISTERS  (op_idx=5)
+[FSM ] t=315000  -> VERIFY_RAW  (op_idx=5)
+[PASS] t=325000  read-after-write
+[FSM ] t=325000  -> READ_REGISTERS  (op_idx=6)
+[FSM ] t=335000  -> ALU_OPERATION  (op_idx=6)
+[PASS] t=345000  ALU input a = x1
+[PASS] t=345000  ALU input b = x2
+[PASS] t=345000  ALU result correct
+[PASS] t=345000  ALU cout correct
+       op=6  a=10101010 b=01010101  result=08080808 cout=0 zero=0
+[FSM ] t=345000  -> WRITE_REGISTERS  (op_idx=6)
+[FSM ] t=355000  -> VERIFY_RAW  (op_idx=6)
+[PASS] t=365000  read-after-write
+[FSM ] t=365000  -> READ_REGISTERS  (op_idx=7)
+[FSM ] t=375000  -> ALU_OPERATION  (op_idx=7)
+[PASS] t=385000  ALU input a = x1
+[PASS] t=385000  ALU input b = x2
+[PASS] t=385000  ALU result correct
+[PASS] t=385000  ALU cout correct
+       op=3  a=10101010 b=01010101  result=11111111 cout=0 zero=0
+[FSM ] t=385000  -> WRITE_REGISTERS  (op_idx=7)
+[FSM ] t=395000  -> VERIFY_RAW  (op_idx=7)
+[PASS] t=405000  read-after-write
+[PASS] t=405000  x0 stays zero
+[FSM ] t=405000  -> CHECK_SETUP  (op_idx=8)
+[FSM ] t=415000  -> CHECK_ZERO  (op_idx=8)
+[PASS] t=425000  ALU zero flag (BEQ)
+[FSM ] t=425000  -> CHECK_SETUP  (op_idx=8)
+[FSM ] t=435000  -> CHECK_ZERO  (op_idx=8)
+[PASS] t=445000  ALU zero flag (BEQ)
+[FSM ] t=445000  -> FLAG_CHECK  (op_idx=8)
+[PASS] t=455000  flag x12 written (equal)
+[PASS] t=455000  flag x13 not written (!equal)
+[FSM ] t=455000  -> DONE  (op_idx=8)
+---- final register contents ----
+x0 = 00000000
+x1 = 10101010
+x2 = 01010101
+x3 = 00000005
+x4 = 11111111
+x5 = 0f0f0f0f
+x6 = 00000000
+x7 = 11111111
+x8 = 11111111
+x9 = 20202020
+x10 = 08080808
+x11 = 10101010
+x12 = 00000001
+x13 = 00000000
+=================================================
+ RESULT: 45 checks passed, 0 failed
+ ALL TESTS PASSED
+=================================================
+$finish called at time : 485 ns : File "D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sim_1/new/final_tb.v" Line 403
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'RF_ALU_FSM_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:09 . Memory (MB): peak = 1079.434 ; gain = 0.000
+file mkdir D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1
+file mkdir D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new
+close [ open D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc w ]
+add_files -fileset constrs_1 D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/constrs_1/new/final.xdc
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.runs/synth_1
+
+launch_runs synth_1 -jobs 8
+WARNING: [HDL 9-3756] overwriting previous definition of module 'full_adder' [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final_fsm.v:41]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'adder_32bit' [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final_fsm.v:55]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'alu_32bit' [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final_fsm.v:85]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'reg_file' [D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/single_cycle.v:23]
+WARNING: [HDL 9-3756] overwriting previous definition of module 'sub_32bit' [D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/sub_32bit.v:22]
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'full_adder()' found in library 'xil_defaultlib'
+Duplicate found at line 23 of file D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/adder.v
+	(Active) Duplicate found at line 41 of file D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final_fsm.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'adder_32bit()' found in library 'xil_defaultlib'
+Duplicate found at line 23 of file D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/adder_32bit.v
+	(Active) Duplicate found at line 55 of file D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final_fsm.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'alu_32bit()' found in library 'xil_defaultlib'
+Duplicate found at line 23 of file D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/alu_32bit.v
+	(Active) Duplicate found at line 85 of file D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final_fsm.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'reg_file()' found in library 'xil_defaultlib'
+Duplicate found at line 9 of file D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final_fsm.v
+	(Active) Duplicate found at line 23 of file D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/single_cycle.v
+WARNING: [filemgmt 20-1318] Duplicate Design Unit 'sub_32bit()' found in library 'xil_defaultlib'
+Duplicate found at line 74 of file D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.srcs/sources_1/new/final_fsm.v
+	(Active) Duplicate found at line 22 of file D:/CA/CA-labs/Vivado_labs/CA/CA.srcs/sources_1/new/sub_32bit.v
+CRITICAL WARNING: [filemgmt 20-742] The top module "final_fsm" specified for this project can not be validated. The current project is using automatic hierarchy update mode, and hence a new suitable replacement top will be automatically selected. If this is not desired, please change the hierarchy update mode to one of the manual compile order modes first, and then set top to any desired value.
+Resolution: To switch to manual update order go to the Sources view, right-click on any node in the hierarchy and in the context menu select: 'Hierarchy Update' option 'No Update' or run the following Tcl Command: set_property source_mgmt_mode None [current_project] (which is the Manual Compile Order mode).
+[Wed Oct 14 14:23:51 2026] Launched synth_1...
+Run output will be captured here: D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.runs/synth_1/runme.log
+update_compile_order -fileset sources_1
+launch_runs impl_1 -jobs 8
+[Wed Oct 14 14:24:41 2026] Launched impl_1...
+Run output will be captured here: D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.runs/impl_1/runme.log
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Wed Oct 14 14:25:45 2026] Launched impl_1...
+Run output will be captured here: D:/CA/CA-labs/Vivado_labs/lab07/single_cycle.runs/impl_1/runme.log

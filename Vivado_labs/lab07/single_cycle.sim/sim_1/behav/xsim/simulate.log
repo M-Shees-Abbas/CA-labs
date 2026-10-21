@@ -1,16 +1,105 @@
 Vivado Simulator 2020.1
 Time resolution is 1 ps
---- Test Case i: Write to x5 ---
-x5 ReadData1 = 0xdeadbeef, ReadData2 = 0xdeadbeef (Expected: 0xDEADBEEF)
---- Test Case ii: Attempt write to x0 ---
-x0 ReadData1 = 0x00000000, ReadData2 = 0x00000000 (Expected: 0x00000000)
---- Test Case iii: Concurrent Read Ports ---
-rs1 (x5) ReadData1 = 0xdeadbeef (Expected: 0xDEADBEEF)
-rs2 (x10) ReadData2 = 0x12345678 (Expected: 0x12345678)
---- Test Case iv: Overwrite Register x5 ---
-x5 ReadData1 after overwrite = 0x87654321 (Expected: 0x87654321)
---- Test Case v: Reset Behavior ---
-After Reset - x5 ReadData1 = 0x00000000 (Expected: 0x00000000)
-After Reset - x10 ReadData2 = 0x00000000 (Expected: 0x00000000)
---- All Tests Completed ---
-$finish called at time : 92 ns : File "C:/Users/User/Desktop/Files/single_cycle/single_cycle.srcs/sim_1/new/single.v" Line 151
+[FSM ] t=5000  -> IDLE  (op_idx=0)
+[FSM ] t=45000  -> INIT_REGS  (op_idx=0)
+[FSM ] t=85000  -> READ_REGISTERS  (op_idx=0)
+[FSM ] t=95000  -> ALU_OPERATION  (op_idx=0)
+[PASS] t=105000  ALU input a = x1
+[PASS] t=105000  ALU input b = x2
+[PASS] t=105000  ALU result correct
+[PASS] t=105000  ALU cout correct
+       op=3  a=10101010 b=01010101  result=11111111 cout=0 zero=0
+[FSM ] t=105000  -> WRITE_REGISTERS  (op_idx=0)
+[FSM ] t=115000  -> VERIFY_RAW  (op_idx=0)
+[PASS] t=125000  read-after-write
+[FSM ] t=125000  -> READ_REGISTERS  (op_idx=1)
+[FSM ] t=135000  -> ALU_OPERATION  (op_idx=1)
+[PASS] t=145000  ALU input a = x1
+[PASS] t=145000  ALU input b = x2
+[PASS] t=145000  ALU result correct
+[PASS] t=145000  ALU cout correct
+       op=4  a=10101010 b=01010101  result=0f0f0f0f cout=1 zero=0
+[FSM ] t=145000  -> WRITE_REGISTERS  (op_idx=1)
+[FSM ] t=155000  -> VERIFY_RAW  (op_idx=1)
+[PASS] t=165000  read-after-write
+[FSM ] t=165000  -> READ_REGISTERS  (op_idx=2)
+[FSM ] t=175000  -> ALU_OPERATION  (op_idx=2)
+[PASS] t=185000  ALU input a = x1
+[PASS] t=185000  ALU input b = x2
+[PASS] t=185000  ALU result correct
+[PASS] t=185000  ALU cout correct
+       op=0  a=10101010 b=01010101  result=00000000 cout=0 zero=0
+[FSM ] t=185000  -> WRITE_REGISTERS  (op_idx=2)
+[FSM ] t=195000  -> VERIFY_RAW  (op_idx=2)
+[PASS] t=205000  read-after-write
+[FSM ] t=205000  -> READ_REGISTERS  (op_idx=3)
+[FSM ] t=215000  -> ALU_OPERATION  (op_idx=3)
+[PASS] t=225000  ALU input a = x1
+[PASS] t=225000  ALU input b = x2
+[PASS] t=225000  ALU result correct
+[PASS] t=225000  ALU cout correct
+       op=1  a=10101010 b=01010101  result=11111111 cout=0 zero=0
+[FSM ] t=225000  -> WRITE_REGISTERS  (op_idx=3)
+[FSM ] t=235000  -> VERIFY_RAW  (op_idx=3)
+[PASS] t=245000  read-after-write
+[FSM ] t=245000  -> READ_REGISTERS  (op_idx=4)
+[FSM ] t=255000  -> ALU_OPERATION  (op_idx=4)
+[PASS] t=265000  ALU input a = x1
+[PASS] t=265000  ALU input b = x2
+[PASS] t=265000  ALU result correct
+[PASS] t=265000  ALU cout correct
+       op=2  a=10101010 b=01010101  result=11111111 cout=0 zero=0
+[FSM ] t=265000  -> WRITE_REGISTERS  (op_idx=4)
+[FSM ] t=275000  -> VERIFY_RAW  (op_idx=4)
+[PASS] t=285000  read-after-write
+[FSM ] t=285000  -> READ_REGISTERS  (op_idx=5)
+[FSM ] t=295000  -> ALU_OPERATION  (op_idx=5)
+[PASS] t=305000  ALU input a = x1
+[PASS] t=305000  ALU input b = x2
+[PASS] t=305000  ALU result correct
+[PASS] t=305000  ALU cout correct
+       op=5  a=10101010 b=01010101  result=20202020 cout=0 zero=0
+[FSM ] t=305000  -> WRITE_REGISTERS  (op_idx=5)
+[FSM ] t=315000  -> VERIFY_RAW  (op_idx=5)
+[PASS] t=325000  read-after-write
+[FSM ] t=325000  -> READ_REGISTERS  (op_idx=6)
+[FSM ] t=335000  -> ALU_OPERATION  (op_idx=6)
+[PASS] t=345000  ALU input a = x1
+[PASS] t=345000  ALU input b = x2
+[PASS] t=345000  ALU result correct
+[PASS] t=345000  ALU cout correct
+       op=6  a=10101010 b=01010101  result=08080808 cout=0 zero=0
+[FSM ] t=345000  -> WRITE_REGISTERS  (op_idx=6)
+[FSM ] t=355000  -> VERIFY_RAW  (op_idx=6)
+[PASS] t=365000  read-after-write
+[FSM ] t=365000  -> READ_REGISTERS  (op_idx=7)
+[FSM ] t=375000  -> ALU_OPERATION  (op_idx=7)
+[PASS] t=385000  ALU input a = x1
+[PASS] t=385000  ALU input b = x2
+[PASS] t=385000  ALU result correct
+[PASS] t=385000  ALU cout correct
+       op=3  a=10101010 b=01010101  result=11111111 cout=0 zero=0
+[FSM ] t=385000  -> WRITE_REGISTERS  (op_idx=7)
+[FSM ] t=395000  -> VERIFY_RAW  (op_idx=7)
+[PASS] t=405000  read-after-write
+[PASS] t=405000  x0 stays zero
+[FSM ] t=405000  -> CHECK_SETUP  (op_idx=8)
+[FSM ] t=415000  -> CHECK_ZERO  (op_idx=8)
+[PASS] t=425000  ALU zero flag (BEQ)
+[FSM ] t=425000  -> CHECK_SETUP  (op_idx=8)
+[FSM ] t=435000  -> CHECK_ZERO  (op_idx=8)
+[PASS] t=445000  ALU zero flag (BEQ)
+[FSM ] t=445000  -> FLAG_CHECK  (op_idx=8)
+[PASS] t=455000  flag x12 written (equal)
+[PASS] t=455000  flag x13 not written (!equal)
+[FSM ] t=455000  -> DONE  (op_idx=8)
+---- final register contents ----
+x0 = 00000000
+x1 = 10101010
+x2 = 01010101
+x3 = 00000005
+x4 = 11111111
+x5 = 0f0f0f0f
+x6 = 00000000
+x7 = 11111111
+x8 =
