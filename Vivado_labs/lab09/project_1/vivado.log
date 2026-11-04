@@ -1,0 +1,503 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Wed Oct 28 12:24:46 2026
+# Process ID: 37244
+# Current directory: C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent26392 C:\Users\ma11212\Downloads\CA\CA-labs\Vivado_labs\lab09\project_1\project_1.xpr
+# Log file: C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/vivado.log
+# Journal file: C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/ma11212/CA lab/CA-labs/Vivado_labs/lab08/project_1' since last save.
+Scanning sources...
+Finished scanning sources
+WARNING: [filemgmt 56-2] IPUserFilesDir: Could not find the directory 'C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.ip_user_files', nor could it be found using path 'C:/Users/ma11212/CA lab/CA-labs/Vivado_labs/lab08/project_1/project_1.ip_user_files'.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2020.1/data/ip'.
+open_project: Time (s): cpu = 00:00:10 ; elapsed = 00:00:05 . Memory (MB): peak = 1030.141 ; gain = 0.000
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/main_crt_unit.v] -no_script -reset -force -quiet
+remove_files  C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/main_crt_unit.v
+close [ open C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Maincontrol.v w ]
+add_files C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Maincontrol.v
+file mkdir C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Maincontrol_tb.v w ]
+add_files -fileset sim_1 C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Maincontrol_tb.v
+update_compile_order -fileset sim_1
+update_compile_order -fileset sim_1
+close [ open C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Alucontrol.v w ]
+add_files C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Alucontrol.v
+update_compile_order -fileset sources_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Alucontrol_tb.v w ]
+add_files -fileset sim_1 C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Alucontrol_tb.v
+update_compile_order -fileset sim_1
+close [ open C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/controlunit.v w ]
+add_files C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/controlunit.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Maincontrol_tb.v] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Maincontrol_tb.v
+export_ip_user_files -of_objects  [get_files C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Alucontrol_tb.v] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Alucontrol_tb.v
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Controlpath.v w ]
+add_files -fileset sim_1 C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Controlpath.v
+update_compile_order -fileset sim_1
+export_ip_user_files -of_objects  [get_files C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Controlpath.v] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Controlpath.v
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Controlpath_tb.v w ]
+add_files -fileset sim_1 C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Controlpath_tb.v
+update_compile_order -fileset sim_1
+update_compile_order -fileset sim_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'ControlPath_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj ControlPath_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Alucontrol.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALUControl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Maincontrol.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MainControl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/controlunit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ControlPath
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Controlpath_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ControlPath_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim'
+"xelab -wto d87976abf47645cdac32f2d49e624163 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot ControlPath_tb_behav xil_defaultlib.ControlPath_tb xil_defaultlib.glbl -log elaborate.log"
+INFO: [Common 17-41] Interrupt caught. Command should exit soon.
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto d87976abf47645cdac32f2d49e624163 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot ControlPath_tb_behav xil_defaultlib.ControlPath_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.MainControl
+Compiling module xil_defaultlib.ALUControl
+Compiling module xil_defaultlib.ControlPath
+Compiling module xil_defaultlib.ControlPath_tb
+Compiling module xil_defaultlib.glbl
+INFO: [Common 17-344] 'run_program' was cancelled
+INFO: [Vivado 12-5357] 'elaborate' step aborted
+launch_simulation: Time (s): cpu = 00:00:01 ; elapsed = 00:00:07 . Memory (MB): peak = 1030.141 ; gain = 0.000
+INFO: [Common 17-344] 'launch_simulation' was cancelled
+synth_design -rtl -name rtl_1
+Command: synth_design -rtl -name rtl_1
+Starting synth_design
+Using part: xc7a35tcpg236-1
+Top: ControlPath
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 1363.594 ; gain = 242.730
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'ControlPath' [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/controlunit.v:4]
+INFO: [Synth 8-6157] synthesizing module 'MainControl' [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Maincontrol.v:6]
+	Parameter OP_RTYPE bound to: 7'b0110011 
+	Parameter OP_ITYPE bound to: 7'b0010011 
+	Parameter OP_LOAD bound to: 7'b0000011 
+	Parameter OP_STORE bound to: 7'b0100011 
+	Parameter OP_BRANCH bound to: 7'b1100011 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Maincontrol.v:34]
+INFO: [Synth 8-6155] done synthesizing module 'MainControl' (1#1) [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Maincontrol.v:6]
+INFO: [Synth 8-6157] synthesizing module 'ALUControl' [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Alucontrol.v:5]
+	Parameter ALU_AND bound to: 4'b0000 
+	Parameter ALU_OR bound to: 4'b0001 
+	Parameter ALU_ADD bound to: 4'b0010 
+	Parameter ALU_XOR bound to: 4'b0011 
+	Parameter ALU_SLL bound to: 4'b0100 
+	Parameter ALU_SRL bound to: 4'b0101 
+	Parameter ALU_SUB bound to: 4'b0110 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Alucontrol.v:28]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Alucontrol.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'ALUControl' (2#1) [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Alucontrol.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'ControlPath' (3#1) [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/controlunit.v:4]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1438.582 ; gain = 317.719
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1438.582 ; gain = 317.719
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1438.582 ; gain = 317.719
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1438.582 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-141] Inserted 1 OBUFs to IO ports without IO buffers.
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1491.320 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+RTL Elaboration Complete:  : Time (s): cpu = 00:00:10 ; elapsed = 00:00:06 . Memory (MB): peak = 1564.969 ; gain = 444.105
+14 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 1564.969 ; gain = 534.828
+refresh_design
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1572.211 ; gain = 5.039
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'ControlPath' [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/controlunit.v:4]
+INFO: [Synth 8-6157] synthesizing module 'MainControl' [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Maincontrol.v:6]
+	Parameter OP_RTYPE bound to: 7'b0110011 
+	Parameter OP_ITYPE bound to: 7'b0010011 
+	Parameter OP_LOAD bound to: 7'b0000011 
+	Parameter OP_STORE bound to: 7'b0100011 
+	Parameter OP_BRANCH bound to: 7'b1100011 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Maincontrol.v:34]
+INFO: [Synth 8-6155] done synthesizing module 'MainControl' (1#1) [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Maincontrol.v:6]
+INFO: [Synth 8-6157] synthesizing module 'ALUControl' [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Alucontrol.v:5]
+	Parameter ALU_AND bound to: 4'b0000 
+	Parameter ALU_OR bound to: 4'b0001 
+	Parameter ALU_ADD bound to: 4'b0010 
+	Parameter ALU_XOR bound to: 4'b0011 
+	Parameter ALU_SLL bound to: 4'b0100 
+	Parameter ALU_SRL bound to: 4'b0101 
+	Parameter ALU_SUB bound to: 4'b0110 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Alucontrol.v:28]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Alucontrol.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'ALUControl' (2#1) [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Alucontrol.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'ControlPath' (3#1) [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/controlunit.v:4]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1607.383 ; gain = 40.211
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1607.383 ; gain = 40.211
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1607.383 ; gain = 40.211
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1607.383 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-141] Inserted 1 OBUFs to IO ports without IO buffers.
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+refresh_design: Time (s): cpu = 00:00:09 ; elapsed = 00:00:06 . Memory (MB): peak = 1661.590 ; gain = 94.418
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'ControlPath_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj ControlPath_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Alucontrol.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALUControl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Maincontrol.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MainControl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/controlunit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ControlPath
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Controlpath_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ControlPath_tb
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim'
+"xelab -wto d87976abf47645cdac32f2d49e624163 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot ControlPath_tb_behav xil_defaultlib.ControlPath_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto d87976abf47645cdac32f2d49e624163 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot ControlPath_tb_behav xil_defaultlib.ControlPath_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+ERROR: [VRFC 10-3180] cannot find port 'ALUControl' on this module [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Controlpath_tb.v:14]
+ERROR: [XSIM 43-3322] Static elaboration of top level Verilog design unit(s) in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-99] Step results log file:'C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'ControlPath_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj ControlPath_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Alucontrol.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALUControl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Maincontrol.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MainControl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/controlunit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ControlPath
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Controlpath_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ControlPath_tb
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim'
+"xelab -wto d87976abf47645cdac32f2d49e624163 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot ControlPath_tb_behav xil_defaultlib.ControlPath_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto d87976abf47645cdac32f2d49e624163 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot ControlPath_tb_behav xil_defaultlib.ControlPath_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+ERROR: [VRFC 10-3180] cannot find port 'ALUControl' on this module [C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Controlpath_tb.v:14]
+ERROR: [XSIM 43-3322] Static elaboration of top level Verilog design unit(s) in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-99] Step results log file:'C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'ControlPath_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj ControlPath_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Alucontrol.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALUControl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Maincontrol.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MainControl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/controlunit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ControlPath
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Controlpath_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ControlPath_tb
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim'
+"xelab -wto d87976abf47645cdac32f2d49e624163 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot ControlPath_tb_behav xil_defaultlib.ControlPath_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto d87976abf47645cdac32f2d49e624163 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot ControlPath_tb_behav xil_defaultlib.ControlPath_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.MainControl
+Compiling module xil_defaultlib.ALUControl
+Compiling module xil_defaultlib.ControlPath
+Compiling module xil_defaultlib.ControlPath_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot ControlPath_tb_behav
+
+****** Webtalk v2020.1 (64-bit)
+  **** SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+  **** IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim/xsim.dir/ControlPath_tb_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Wed Oct 28 13:11:33 2026...
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:05 . Memory (MB): peak = 1683.855 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '5' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "ControlPath_tb_behav -key {Behavioral:sim_1:Functional:ControlPath_tb} -tclbatch {ControlPath_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+source ControlPath_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'ControlPath_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:09 . Memory (MB): peak = 1685.453 ; gain = 1.598
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Top_ctrlunit.v w ]
+add_files -fileset sim_1 C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Top_ctrlunit.v
+update_compile_order -fileset sim_1
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+export_ip_user_files -of_objects  [get_files C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Top_ctrlunit.v] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Top_ctrlunit.v
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Top_ctrlunit.v w ]
+add_files -fileset sim_1 C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Top_ctrlunit.v
+update_compile_order -fileset sim_1
+export_ip_user_files -of_objects  [get_files C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Top_ctrlunit.v] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Top_ctrlunit.v
+close [ open C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Top_ctrlunit.v w ]
+add_files C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Top_ctrlunit.v
+update_compile_order -fileset sources_1
+close_design
+close [ open C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Switches.v w ]
+add_files C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Switches.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+close [ open C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/LEDS.v w ]
+add_files C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/LEDS.v
+update_compile_order -fileset sources_1
+close [ open C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Debouncer.v w ]
+add_files C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Debouncer.v
+update_compile_order -fileset sources_1
+file mkdir C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/constrs_1
+file mkdir C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/constrs_1/new
+close [ open C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/constrs_1/new/Pins.xdc w ]
+add_files -fileset constrs_1 C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/constrs_1/new/Pins.xdc
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+launch_runs synth_1 -jobs 10
+[Wed Oct 28 13:46:08 2026] Launched synth_1...
+Run output will be captured here: C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 10
+[Wed Oct 28 13:46:45 2026] Launched impl_1...
+Run output will be captured here: C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.runs/impl_1/runme.log
+launch_runs impl_1 -to_step write_bitstream -jobs 10
+[Wed Oct 28 13:48:05 2026] Launched impl_1...
+Run output will be captured here: C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.runs/impl_1/runme.log
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2020.1
+  **** Build date : May 27 2020 at 20:24:38
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+****** Xilinx cs_server v2020.1.0
+  **** Build date : May 14 2020-06:10:29
+    ** Copyright 2017-2020 Xilinx, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:01 ; elapsed = 00:00:08 . Memory (MB): peak = 1694.078 ; gain = 0.000
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210183AF3060A
+set_property PROGRAM.FILE {C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.runs/impl_1/top_control.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.runs/impl_1/top_control.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.runs/impl_1/top_control.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.runs/impl_1/top_control.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Common 17-41] Interrupt caught. Command should exit soon.
+ERROR: [Labtools 27-3165] End of startup status: LOW
+INFO: [Common 17-344] 'program_hw_devices' was cancelled
+reset_run synth_1
+close_hw_manager
+launch_runs synth_1 -jobs 10
+[Wed Oct 28 14:04:30 2026] Launched synth_1...
+Run output will be captured here: C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 10
+[Wed Oct 28 14:05:31 2026] Launched impl_1...
+Run output will be captured here: C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.runs/impl_1/runme.log
+launch_runs impl_1 -to_step write_bitstream -jobs 10
+[Wed Oct 28 14:06:40 2026] Launched impl_1...
+Run output will be captured here: C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.runs/impl_1/runme.log
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2020.1
+  **** Build date : May 27 2020 at 20:24:38
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+****** Xilinx cs_server v2020.1.0
+  **** Build date : May 14 2020-06:10:29
+    ** Copyright 2017-2020 Xilinx, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:00 ; elapsed = 00:00:07 . Memory (MB): peak = 3183.289 ; gain = 0.000
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210183AF3060A
+set_property PROGRAM.FILE {C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.runs/impl_1/top_control.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1435] Device xc7a35t (JTAG device index = 0) is not programmed (DONE status = 0).
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.runs/impl_1/top_control.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210183AF3060A
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210183AF3060A
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.runs/impl_1/top_control.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210183AF3060A
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Oct 28 14:28:07 2026...

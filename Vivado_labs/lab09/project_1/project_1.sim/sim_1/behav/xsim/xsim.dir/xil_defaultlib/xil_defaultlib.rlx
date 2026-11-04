@@ -1,0 +1,9 @@
+0.7
+2020.1
+May 27 2020
+20:09:33
+C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.sim/sim_1/behav/xsim/glbl.v,1590624368,verilog,,,,glbl,,,,,,,,
+C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Controlpath_tb.v,1793175084,verilog,,,,ControlPath_tb,,,,,,,,
+C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Alucontrol.v,1793174525,verilog,,C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Maincontrol.v,,ALUControl,,,,,,,,
+C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/Maincontrol.v,1793173077,verilog,,C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/controlunit.v,,MainControl,,,,,,,,
+C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sources_1/new/controlunit.v,1793174548,verilog,,C:/Users/ma11212/Downloads/CA/CA-labs/Vivado_labs/lab09/project_1/project_1.srcs/sim_1/new/Controlpath_tb.v,,ControlPath,,,,,,,,
