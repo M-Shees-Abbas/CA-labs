@@ -16,15 +16,10 @@ create_clock -period 10.000 -name sys_clk [get_ports clk100]
 create_generated_clock -name clk_1MHz -source [get_ports clk100] -divide_by 100 [get_pins u_clkdiv/clk_reg_reg/Q]
 
 ## ---- Buttons: btnC = CPU reset, btnU = FSM reset button (read by the program at 0x2008) ----
-## ----          btnL = previous program, btnR = next program                           ----
 set_property PACKAGE_PIN U18 [get_ports btnC]
 set_property IOSTANDARD LVCMOS33 [get_ports btnC]
 set_property PACKAGE_PIN T18 [get_ports btnU]
 set_property IOSTANDARD LVCMOS33 [get_ports btnU]
-set_property PACKAGE_PIN W19 [get_ports btnL]
-set_property IOSTANDARD LVCMOS33 [get_ports btnL]
-set_property PACKAGE_PIN T17 [get_ports btnR]
-set_property IOSTANDARD LVCMOS33 [get_ports btnR]
 
 ## ---- Switches sw[15:0] ----
 set_property PACKAGE_PIN V17 [get_ports {sw[0]}]

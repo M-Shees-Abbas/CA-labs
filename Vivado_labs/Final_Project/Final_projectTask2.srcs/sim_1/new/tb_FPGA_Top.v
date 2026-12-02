@@ -4,13 +4,13 @@
 // (PROGRAM = 3 self-test through ClockDivider, reset logic and synchronisers).
 // =====================================================================
 module tb_FPGA_Top;
-    reg clk100 = 0, btnC = 0, btnU = 0, btnL = 0, btnR = 0;
+    reg clk100 = 0, btnC = 0, btnU = 0;
     reg [15:0] sw = 0;
     wire [15:0] led;
     integer errors = 0;
     time t_prev = 0, period = 0;
 
-    FPGA_Top #(.PROGRAM(3)) dut (.clk100(clk100), .btnC(btnC), .btnU(btnU), .btnL(btnL), .btnR(btnR), .sw(sw), .led(led));
+    FPGA_Top #(.PROGRAM(3)) dut (.clk100(clk100), .btnC(btnC), .btnU(btnU), .sw(sw), .led(led));
     always #5 clk100 = ~clk100;                    // 100 MHz
 
     always @(posedge dut.clk_1MHz) begin           // measure processor-clock period
